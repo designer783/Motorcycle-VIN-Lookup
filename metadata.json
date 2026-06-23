@@ -1,0 +1,6 @@
+{
+  "name": "Motorcycle VIN Lookup",
+  "description": "Get detailed vehicle history reports for any classic or modern motorcycle using its 17-digit VIN code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
